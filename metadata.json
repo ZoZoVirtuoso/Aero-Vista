@@ -1,0 +1,6 @@
+{
+  "name": "Aero Vista",
+  "description": "Explore a sunlit 2000s Frutiger Aero floating sky city with glassy skyscrapers, infinity pools, drifting iridescent bubbles, and interactive residents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
